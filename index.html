@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NICHÈ Pen Co. — a curated luxury pen boutique for the art of everyday writing.">
+  <meta name="author" content="Anna Nichole C. Amad">
+  <title>NICHÈ Pen Co. | The Art of Everyday Writing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#mainContent">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="#home"><span class="brand-name">NICHÈ</span><span class="brand-sub">PEN CO.</span></a>
+  <nav class="main-nav" aria-label="Main navigation"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#about">Our Story</a></nav>
+  <div class="header-actions">
+    <div class="account-menu-wrap"><button type="button" class="outline-button" id="accountBtn">Sign in</button><div class="account-menu" id="accountMenu" hidden><button type="button" id="viewOrdersMenu">My orders</button><button type="button" id="logoutBtn" class="account-logout">Log out</button></div></div>
+    <button type="button" class="outline-button" id="wishlistBtn"><span class="header-heart" aria-hidden="true">♥</span> Wishlist <span id="wishCount">0</span></button>
+    <button type="button" class="cart-button" id="cartBtn">Cart <span class="cart-count" id="cartCount">0</span></button>
+    <button type="button" class="outline-button admin-link" id="adminBtn">Admin</button>
+  </div>
+</header>
+<main id="mainContent">
+  <section class="hero" id="home" aria-labelledby="heroTitle">
+    <div class="hero-frame">
+      <div class="hero-content">
+        <p class="eyebrow">THE ART OF EVERYDAY WRITING</p>
+        <h1 id="heroTitle">Make every<br><em>word matter.</em></h1>
+        <p class="hero-description">Discover thoughtfully selected pens that turn everyday notes, plans, and ideas into something worth keeping.</p>
+        <a class="primary-button" href="#shop">Discover the collection <span>↗</span></a>
+        <div class="hero-note"><span class="note-line"></span>Find the pen that feels like you.</div>
+      </div>
+      <div class="hero-art" aria-label="Featured NICHÈ pen collection">
+        <div class="hero-art-kicker">NICHÈ / SIGNATURE EDITION</div>
+        <div class="hero-product-card"><span class="hero-product-label">FEATURED PIECE · 01</span><img src="images/PremiumGoldBallpen.jpg" alt="Premium gold ballpen from the NICHÈ collection"><span class="hero-product-name">Premium Gold Ballpen</span></div>
+        <div class="hero-orbit" aria-hidden="true"></div>
+        <div class="hero-caption">OBJECTS FOR THE ART OF WRITING</div>
+      </div>
+    </div>
+    <div class="hero-bottomline"><span>CURATED WRITING ESSENTIALS</span><span>EST. NICHÈ PEN CO.</span></div>
+  </section>
+  <section class="benefits"><div><span>01</span><strong>Thoughtful picks</strong><small>For every kind of writer</small></div><div><span>02</span><strong>Lovely details</strong><small>Little things, beautifully made</small></div><div><span>03</span><strong>Easy checkout</strong><small>Your order, your way</small></div></section>
+  <section class="shop-section" id="shop">
+    <div class="section-heading"><div><p class="eyebrow">THE NICHÈ COLLECTION</p><h2>Find your <em>favorite.</em></h2></div><p class="section-intro">A pen for every page, idea, and little moment.</p></div>
+    <div class="shop-tools">
+      <div class="category-list" id="categoryList">
+        <button class="category-chip active" data-category="All">All pens</button><button class="category-chip" data-category="Classic">Classic</button><button class="category-chip" data-category="Gel">Gel pens</button><button class="category-chip" data-category="Cute">Cute &amp; pastel</button><button class="category-chip" data-category="Special">Special</button>
+        <button class="category-chip status-chip" data-stock="available">Available</button><button class="category-chip status-chip" data-stock="unavailable">Unavailable</button>
+      </div>
+      <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" aria-label="Search pens" placeholder="Search pens..."></label>
+    </div>
+    <div class="filter-row"><label>Sort by <select id="sortSelect"><option value="featured">Featured</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option><option value="name">Name: A–Z</option><option value="stock">Stock: highest first</option></select></label><span id="productCount" aria-live="polite">23 products</span><span>Prices in Philippine pesos</span></div>
+    <div class="product-grid" id="productGrid" aria-live="polite" aria-label="Pen products"></div>
+  </section>
+  <section class="story-section" id="about"><div class="story-mark">N.</div><div><p class="eyebrow">A NOTE FROM NICHÈ</p><h2>Small things can<br>make <em>big ideas.</em></h2><p>At NICHÈ Pen Co., we believe the right pen can make everyday writing feel a little more special. Choose your favorite and start your next story.</p></div></section>
+  <section class="trust-strip"><div><b>Secure-style demo checkout</b><span>Demo only — no real payments are processed.</span></div><div><b>Helpful support</b><span>Questions? Contact nichepenco@example.com</span></div><div><b>Shop with confidence</b><span>Review your order before confirming.</span></div></section>
+</main>
+<footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-name">NICHÈ</span><span class="brand-sub">PEN CO.</span></a><p>Write Your Own Story.</p><small>© 2026 NICHÈ Pen Co. — Anna Nichole C. Amad.</small></footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartHeading" aria-hidden="true"><div class="drawer-header"><div><p class="eyebrow">YOUR SELECTION</p><h2 id="cartHeading">Your cart <span id="drawerCount">(0)</span></h2></div><button class="close-button" data-close="cart">×</button></div><div class="cart-items" id="cartItems"></div><div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><strong id="cartSubtotal">₱0.00</strong></div><p class="muted small">Shipping and discounts are calculated at checkout.</p><button type="button" class="primary-button full-button" id="checkoutBtn">Proceed to checkout →</button><button class="text-button" data-close="cart">Continue shopping</button></div></aside>
+<section class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutHeading" aria-hidden="true"><div class="modal-header"><div><p class="eyebrow">ALMOST YOURS</p><h2 id="checkoutHeading">Checkout</h2></div><button class="close-button" data-close="checkout">×</button></div><form id="checkoutForm"><div class="form-grid"><label>Full name<input name="name" required maxlength="80" autocomplete="name" placeholder="Your full name"></label><label>Contact number<input name="phone" type="tel" required autocomplete="tel" pattern="[0-9+() -]{7,20}" placeholder="09XX XXX XXXX"></label><label class="wide">Email address<input name="email" type="email" required autocomplete="email" placeholder="you@example.com"></label><label class="wide">Delivery address<textarea name="address" rows="2" required autocomplete="street-address" placeholder="House number, street, barangay, city"></textarea></label></div>
+  <h3 class="form-title">Select payment method</h3><div class="payment-options">
+    <label class="payment-card"><input type="radio" name="payment" value="GCash" required><span class="payment-logo gcash">G</span><b>GCash</b><small>E-wallet</small></label>
+    <label class="payment-card"><input type="radio" name="payment" value="Maya"><span class="payment-logo maya">M</span><b>Maya</b><small>E-wallet</small></label>
+    <label class="payment-card"><input type="radio" name="payment" value="Credit Card"><span class="payment-logo visa">VISA</span><b>Credit card</b><small>Demo selection</small></label>
+    <label class="payment-card"><input type="radio" name="payment" value="Debit Card"><span class="payment-logo debit">▤</span><b>Debit card</b><small>Demo selection</small></label>
+    <label class="payment-card"><input type="radio" name="payment" value="Cash on Delivery"><span class="payment-logo cod">₱</span><b>Cash on delivery</b><small>Pay upon arrival</small></label>
+  </div><div class="coupon-row"><input id="couponInput" placeholder="Discount code (NICHOZE = 35% off, WELCOME = 25% off)"><button type="button" class="outline-button" id="applyCoupon">Apply</button></div><p class="payment-note" id="paymentNote">Choose a payment method. This is a school-project demo; no real payment details are requested.</p>
+  <div class="order-breakdown"><div><span>Subtotal</span><b id="checkoutSubtotal">₱0.00</b></div><div><span>Shipping</span><b id="shippingFee">₱50.00</b></div><div><span>Discount</span><b id="discountValue">₱0.00</b></div><div class="grand-total"><span>Order total</span><strong id="checkoutTotal">₱0.00</strong></div></div><button class="primary-button full-button" type="submit">Place demo order →</button><p class="safe-note">Demo checkout only. Never enter real card numbers, passwords, or GCash/Maya PINs.</p></form></section>
+<section class="modal compact-modal" id="accountModal" role="dialog" aria-modal="true" aria-labelledby="accountTitle" aria-hidden="true"><div class="modal-header"><div><p class="eyebrow">WELCOME TO NICHÈ</p><h2 id="accountTitle">Customer sign in</h2></div><button class="close-button" data-close="account">×</button></div><form id="accountForm"><label>Full name<input name="name" id="accountName" required placeholder="Your name"></label><label>Email address<input name="email" id="accountEmail" type="email" required placeholder="you@example.com"></label><label>Password<input name="password" id="accountPassword" type="password" minlength="4" required placeholder="At least 4 characters"></label><button class="primary-button full-button" type="submit" id="accountSubmit">Sign in / Create account</button><p class="safe-note">Demo account stored only in this browser. Do not reuse real passwords.</p></form><button type="button" class="text-button" id="toggleAccountMode">Need an account? Register</button></section>
+<section class="modal" id="wishlistModal" role="dialog" aria-modal="true" aria-labelledby="wishlistHeading" aria-hidden="true"><div class="modal-header"><div><p class="eyebrow">SAVED FOR LATER</p><h2 id="wishlistHeading">Your wishlist</h2></div><button class="close-button" data-close="wishlist">×</button></div><div id="wishlistItems" class="cart-items"></div></section>
+<section class="modal" id="ordersModal" role="dialog" aria-modal="true" aria-labelledby="ordersHeading" aria-hidden="true"><div class="modal-header"><div><p class="eyebrow">YOUR PURCHASES</p><h2 id="ordersHeading">My orders</h2></div><button class="close-button" data-close="orders">×</button></div><div id="customerOrders"></div></section>
+<section class="modal admin-modal" id="adminModal" role="dialog" aria-modal="true" aria-labelledby="adminHeading" aria-hidden="true"><div class="modal-header"><div><p class="eyebrow">STORE MANAGEMENT</p><h2 id="adminHeading">Admin dashboard</h2></div><button class="close-button" data-close="admin">×</button></div><div id="adminLogin"><p class="muted">Sign in to manage this demo store.</p><label>Admin password<input id="adminPassword" type="password" placeholder="Enter demo password"></label><button class="primary-button full-button" id="adminLoginBtn" type="button">Open dashboard</button><p class="safe-note">Demo password: <b>nicheadmin</b></p></div><div id="adminPanel" hidden><div class="admin-tabs"><button class="category-chip active" data-admin-tab="overview">Overview</button><button class="category-chip" data-admin-tab="products">Products</button><button class="category-chip" data-admin-tab="orders">Orders</button></div><div id="adminContent"></div></div></section>
+<section class="modal product-preview-modal" id="productPreviewModal" role="dialog" aria-modal="true" aria-labelledby="previewName" aria-hidden="true">
+  <button class="close-button preview-close" data-close="preview" aria-label="Close">×</button>
+  <div class="preview-image-wrap"><span id="previewBadge" class="stock-badge">AVAILABLE</span><button type="button" id="previewImageWish" class="heart-button preview-heart" aria-label="Add to wishlist" aria-pressed="false">♡</button><img id="previewImage" src="" alt=""></div>
+  <div class="preview-details"><p class="eyebrow" id="previewCategory">NICHÈ COLLECTION</p><h2 id="previewName">Product name</h2><strong class="preview-price" id="previewPrice">₱0.00</strong><p class="muted" id="previewDescription">A lovely everyday writing essential.</p><p class="preview-stock" id="previewStock"></p><div class="preview-actions"><button type="button" class="add-button" id="previewAdd">Add to Cart +</button><button type="button" class="buy-button" id="previewBuy">Buy Now →</button></div><button type="button" id="previewWish" class="preview-wishlist-button" aria-label="Add to wishlist" aria-pressed="false">♡ <span>Add to Wishlist</span></button></div>
+</section>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body></html>
