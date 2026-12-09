@@ -62,5 +62,4 @@ For a real public store, server-side authentication, a database, secure admin au
 - `script.js` — catalog, search/filter/sort, cart, totals, validation, wishlist, accounts, stock, and order workflow.
 - `images/` — product photos used by the catalog and order history.
 - `.github/workflows/deploy-pages.yml` — GitHub Pages deployment workflow.
-- `GITHUB_PAGES_SETUP.md` — step-by-step publishing instructions.
-- `PRESENTATION_GUIDE.md` — timed presentation script, rubric checklist, and sample viva questions.
+
